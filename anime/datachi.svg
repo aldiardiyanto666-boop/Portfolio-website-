@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 150">
+  <!-- Datachi: maskot kucing analis data, ilustrasi orisinal -->
+  <g stroke="#1D1840" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- ekor -->
+    <path d="M100 124c22 0 30-20 20-32" fill="none" stroke-width="11"/>
+    <path d="M100 124c22 0 30-20 20-32" fill="none" stroke="#FFFFFF" stroke-width="4.5"/>
+    <!-- badan -->
+    <ellipse cx="70" cy="122" rx="36" ry="24" fill="#FFFFFF"/>
+    <!-- telinga -->
+    <path d="M28 54 L33 12 L64 38 Z" fill="#FFFFFF"/>
+    <path d="M112 54 L107 12 L76 38 Z" fill="#FFFFFF"/>
+  </g>
+  <path d="M36 44 L38.5 23 L55 37 Z" fill="#FF9EC0"/>
+  <path d="M104 44 L101.5 23 L85 37 Z" fill="#FF9EC0"/>
+  <!-- kepala -->
+  <ellipse cx="70" cy="66" rx="47" ry="38" fill="#FFFFFF" stroke="#1D1840" stroke-width="3.5"/>
+  <!-- ikat kepala -->
+  <path d="M27 50 Q70 30 113 50" fill="none" stroke="#FF4D8D" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="70" cy="38" r="5" fill="#FFD23F" stroke="#1D1840" stroke-width="2"/>
+  <!-- mata -->
+  <ellipse cx="51" cy="67" rx="7.5" ry="10" fill="#1D1840"/>
+  <ellipse cx="89" cy="67" rx="7.5" ry="10" fill="#1D1840"/>
+  <ellipse cx="51" cy="70" rx="5" ry="5" fill="#7B5CFF"/>
+  <ellipse cx="89" cy="70" rx="5" ry="5" fill="#7B5CFF"/>
+  <circle cx="54" cy="62.5" r="3.2" fill="#FFFFFF"/>
+  <circle cx="92" cy="62.5" r="3.2" fill="#FFFFFF"/>
+  <circle cx="48.5" cy="72" r="1.6" fill="#FFFFFF"/>
+  <circle cx="86.5" cy="72" r="1.6" fill="#FFFFFF"/>
+  <!-- pipi -->
+  <ellipse cx="38" cy="82" rx="7.5" ry="4.2" fill="#FF9EC0" opacity=".85"/>
+  <ellipse cx="102" cy="82" rx="7.5" ry="4.2" fill="#FF9EC0" opacity=".85"/>
+  <!-- mulut ω & kumis -->
+  <path d="M62 81 q4 5 8 0 q4 5 8 0" fill="none" stroke="#1D1840" stroke-width="2.6" stroke-linecap="round"/>
+  <g stroke="#1D1840" stroke-width="2" stroke-linecap="round">
+    <path d="M24 72 L12 69M24 78 L11 79"/>
+    <path d="M116 72 L128 69M116 78 L129 79"/>
+  </g>
+  <!-- papan grafik -->
+  <rect x="46" y="106" width="48" height="36" rx="6" fill="#7B5CFF" stroke="#1D1840" stroke-width="3.5"/>
+  <rect x="53" y="126" width="8" height="10" rx="1.5" fill="#FFD23F"/>
+  <rect x="66" y="119" width="8" height="17" rx="1.5" fill="#4FC3F7"/>
+  <rect x="79" y="112" width="8" height="24" rx="1.5" fill="#FF4D8D"/>
+  <!-- tangan -->
+  <circle cx="47" cy="122" r="7" fill="#FFFFFF" stroke="#1D1840" stroke-width="3"/>
+  <circle cx="93" cy="122" r="7" fill="#FFFFFF" stroke="#1D1840" stroke-width="3"/>
+  <!-- kilau -->
+  <path d="M122 30 l3 7 7 3 -7 3 -3 7 -3 -7 -7 -3 7 -3z" fill="#FFD23F" stroke="#1D1840" stroke-width="1.5"/>
+</svg>
