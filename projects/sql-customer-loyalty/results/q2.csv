@@ -1,0 +1,6 @@
+segmen,jumlah_pelanggan,persen_pelanggan,rata2_recency_hari,rata2_frekuensi,total_belanja,persen_omzet
+1. Champions,420,35.0,5.0,17.4,426327000,75.8
+2. Loyal,129,10.8,6.0,2.3,16036000,2.8
+3. Pelanggan Baru / Jarang,51,4.3,7.0,1.0,2219000,0.4
+4. Berisiko Pergi,175,14.6,59.0,8.9,88785000,15.8
+5. Tidak Aktif,425,35.4,81.0,1.4,29407000,5.2

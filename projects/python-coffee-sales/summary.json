@@ -1,0 +1,29 @@
+{
+  "omzet_total": 613361000,
+  "jumlah_order": 13371,
+  "aov": 45872,
+  "item_per_order": 2.06,
+  "omzet_bulanan": {
+    "2025-01": 204595000,
+    "2025-02": 197766000,
+    "2025-03": 211000000
+  },
+  "top_menu": "Kopi Susu Gula Aren",
+  "top_menu_share": 0.193,
+  "kategori_share": {
+    "Kopi": 0.559,
+    "Non-Kopi": 0.187,
+    "Roti & Pastry": 0.253
+  },
+  "metode_bayar_share": {
+    "QRIS": 0.481,
+    "GoFood/GrabFood": 0.219,
+    "Tunai": 0.197,
+    "Debit": 0.102,
+    "Tidak Tercatat": 0.001
+  },
+  "weekend_uplift": 0.288,
+  "pagi_turun_ramadan": -0.433,
+  "malam_naik_ramadan": 0.543,
+  "jam_tersibuk": 8
+}
